@@ -6,7 +6,11 @@ Student ID: 2026124499
 
 **Project Description**
 
-The Personal Profile Management System is a web-based application developed for CSC584 Individual Assignment 2. It enhances the basic Profile Application from Assignment 1 into a database-driven system that allows students to manage their personal information.
+PersonalProfile is a web application developed to simplify the management of student personal information. It provides a centralized platform where students can register their details and access their profiles through a user-friendly dashboard.
+
+The application allows users to view individual profiles as well as browse records of other registered students. It also includes profile searching and editing functions, giving users an easier way to locate and maintain student information. Additionally, administrators or authorized users can remove selected profile records when necessary.
+
+The system aims to make student information management more organized, convenient and accessible.
 
 The application integrates HTML Forms, Java Servlet, JavaBean, JDBC, JSP and Apache Derby Database to store, retrieve, update, search and delete student profile information.
 
