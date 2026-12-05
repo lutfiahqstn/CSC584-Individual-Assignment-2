@@ -22,14 +22,23 @@ The application integrates HTML Forms, Java Servlet, JavaBean, JDBC, JSP and Apa
 
 3. My Profile – Displays the current user's personal information.
 
-4. Edit Personal Profile – Allows users to update their own profile.
+4. Admin Login and Logout – Admin must log in before updating or deleting profiles.
 
 5. All Student Profiles – Displays all registered student records.
 
 6. Search Profile – Searches student records by Student ID or name.
 
-7. Update Student Profile – Allows existing student records to be updated.
+7. Update Student Profile – Allows the logged-in admin to update existing student records.
 
-8. Delete Student Profile – Allows selected student records to be deleted with confirmation.
+8. Delete Student Profile – Allows the logged-in admin to delete selected records with confirmation.
 
 9. Responsive User Interface – Provides an organised and user-friendly interface.
+
+**Admin Login (Assignment Demo)**
+
+- Username: `admin`
+- Password: `admin123`
+- Change these demonstration credentials in `web/WEB-INF/web.xml` before using a shared deployment.
+- Students can register, view My Profile, browse all profiles and search without logging in.
+- Admin Login opens All Student Profiles with Update and Delete actions. Logout removes admin access and keeps the student profile session.
+- Direct edit, update and delete requests also require an admin session.

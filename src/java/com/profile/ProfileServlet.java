@@ -208,6 +208,13 @@ public class ProfileServlet extends HttpServlet {
     
     protected void updateStudentProfile(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
+        HttpSession adminSession = request.getSession(false);
+        if (adminSession == null || !Boolean.TRUE.equals(adminSession.getAttribute("adminLoggedIn")))
+        {
+            response.sendRedirect(request.getContextPath() + "/adminLogin.jsp");
+            return;
+        }
+
         
         request.setCharacterEncoding("UTF-8");
         
@@ -259,6 +266,13 @@ public class ProfileServlet extends HttpServlet {
     
     protected void deleteStudentProfile(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
+        HttpSession adminSession = request.getSession(false);
+        if (adminSession == null || !Boolean.TRUE.equals(adminSession.getAttribute("adminLoggedIn")))
+        {
+            response.sendRedirect(request.getContextPath() + "/adminLogin.jsp");
+            return;
+        }
+
         
         String studentID = request.getParameter("studentID");
         
@@ -286,6 +300,13 @@ public class ProfileServlet extends HttpServlet {
     
     protected void editStudentProfile(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
+        HttpSession adminSession = request.getSession(false);
+        if (adminSession == null || !Boolean.TRUE.equals(adminSession.getAttribute("adminLoggedIn")))
+        {
+            response.sendRedirect(request.getContextPath() + "/adminLogin.jsp");
+            return;
+        }
+
         
         String studentID = request.getParameter("studentID");
         

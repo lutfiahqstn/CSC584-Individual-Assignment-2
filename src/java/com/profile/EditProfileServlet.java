@@ -38,6 +38,12 @@ public class EditProfileServlet extends HttpServlet {
         response.setContentType("text/html;charset=UTF-8");
         
         HttpSession session = request.getSession(false);
+        if (session == null || !Boolean.TRUE.equals(session.getAttribute("adminLoggedIn")))
+        {
+            response.sendRedirect(request.getContextPath() + "/adminLogin.jsp");
+            return;
+        }
+
 
         if (session == null || session.getAttribute("studentID") == null) 
         {
@@ -86,6 +92,12 @@ public class EditProfileServlet extends HttpServlet {
         request.setCharacterEncoding("UTF-8");
 
         HttpSession session = request.getSession(false);
+        if (session == null || !Boolean.TRUE.equals(session.getAttribute("adminLoggedIn")))
+        {
+            response.sendRedirect(request.getContextPath() + "/adminLogin.jsp");
+            return;
+        }
+
 
         if (session == null || session.getAttribute("studentID") == null) 
         {

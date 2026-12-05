@@ -6,6 +6,7 @@
 <%@page import="com.profile.ProfileBean"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <%
+    boolean isAdmin = Boolean.TRUE.equals(session.getAttribute("adminLoggedIn"));
     List<ProfileBean> profiles = (List<ProfileBean>) request.getAttribute("profiles");
 %>
 
@@ -387,6 +388,16 @@
                 <h1>ALL STUDENT PROFILES</h1>
                 <p>View registered student information</p>
             </div>
+            <div class="admin-navigation">
+                <% if (isAdmin) { %>
+                    <span>Admin access</span>
+                    <form action="LogoutServlet" method="POST">
+                        <button type="submit" class="admin-button">Logout</button>
+                    </form>
+                <% } else { %>
+                    <a href="adminLogin.jsp" class="admin-button">Admin Login</a>
+                <% } %>
+            </div>
             <!-- search student profiles -->
             <div class="search-container">
                 <form action="ProfileServlet" method="GET" class="search-form">
@@ -437,6 +448,7 @@
                         </div>
                     </div>
                     <!-- student profile actions -->
+                    <% if (isAdmin) { %>
                     <div class="profile-actions">
                         <a href="<%= request.getContextPath() %>/ProfileServlet?action=edit&studentID=<%= java.net.URLEncoder.encode(profile.getStudentID(), "UTF-8") %>" class="update-btn">
                             Update Profile
@@ -448,7 +460,8 @@
                                 Delete Profile
                             </button>
                         </form>
-                    </div>                        
+                    </div>
+                    <% } %>
                 </div>
                 <%  
                     }

@@ -16,6 +16,15 @@
         <servlet-name>EditProfileServlet</servlet-name>
         <url-pattern>/EditProfileServlet</url-pattern>
     </servlet-mapping>
+    <!-- Simple admin account for the assignment demonstration. -->
+    <context-param>
+        <param-name>adminUsername</param-name>
+        <param-value>admin</param-value>
+    </context-param>
+    <context-param>
+        <param-name>adminPassword</param-name>
+        <param-value>admin123</param-value>
+    </context-param>
     <session-config>
         <session-timeout>
             30

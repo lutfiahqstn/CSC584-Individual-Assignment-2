@@ -3,6 +3,13 @@
 --%>
 
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
+<%
+    if (!Boolean.TRUE.equals(session.getAttribute("adminLoggedIn")))
+    {
+        response.sendRedirect(request.getContextPath() + "/adminLogin.jsp");
+        return;
+    }
+%>
 <!DOCTYPE html>
 <html>
     <head>

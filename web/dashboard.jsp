@@ -26,7 +26,7 @@
                 <div class="dashboard-welcome">
                     <h2>Welcome to Your Dashboard!</h2>
                     <p>
-                        Manage and update your personal information. 
+                        Register and view student personal information.
                     </p>
                 </div>
                 
@@ -37,23 +37,33 @@
                         <br>
                         <h3>My Profile</h3>
                         <p>View your submitted personal information.</p>
-                        <span>View Profile →</span>
+                        <span>View Profile &rarr;</span>
                     </a>                    
-                    <!-- edit profile -->
-                    <a href="<%= request.getContextPath() %>/EditProfileServlet" class="dashboard-card">
+                    <!-- register without login -->
+                    <a href="index.html" class="dashboard-card">
                         <br>
-                        <h3>Edit Profile</h3>
-                        <p>Update your personal information whenever needed.</p>
-                        <span>Edit →</span>
-                    </a> 
+                        <h3>Register Profile</h3>
+                        <p>Register your personal information.</p>
+                        <span>Register &rarr;</span>
+                    </a>
                     <!-- view all student profiles -->
                     <a href="<%= request.getContextPath() %>/ProfileServlet?action=viewAll" class="dashboard-card">
                         <br>
                         <h3>All Student Profiles</h3>
                         <p>View all student records stored in the database.</p>
-                        <span>View All Profiles →</span>
+                        <span>View All Profiles &rarr;</span>
                     </a>
                 </section>
+                <div class="admin-navigation">
+                    <% if (Boolean.TRUE.equals(session.getAttribute("adminLoggedIn"))) { %>
+                        <span>Admin access</span>
+                        <form action="LogoutServlet" method="POST">
+                            <button type="submit" class="admin-button">Logout</button>
+                        </form>
+                    <% } else { %>
+                        <a href="adminLogin.jsp" class="admin-button">Admin Login</a>
+                    <% } %>
+                </div>
                 <!-- application information -->
                 <section class="dashboard-information">
                     <h3>About This Application</h3>

@@ -842,3 +842,29 @@ body:not(.form-page) .edit-btn
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
+/* Admin login and navigation */
+.admin-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    font-family: 'Poppins', sans-serif;
+}
+.admin-navigation form { margin: 0; }
+.admin-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #102f55;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.admin-button:hover { background: #2563EB; }
+.login-error { color: #B91C1C; text-align: center; }
+.admin-login-page .profile-card { min-height: 0; }
+.admin-login-page .form-container { min-height: 0; padding-bottom: 30px; }
