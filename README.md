@@ -16,7 +16,7 @@ The application integrates HTML Forms, Java Servlet, JavaBean, JDBC, JSP and Apa
 
 2. My Profile – Displays the current user's personal information.
 
-3. Edit Profile – Allows users to update their own profile.
+3. Edit Personal Profile – Allows users to update their own profile.
 
 4. All Student Profiles – Displays all registered student records.
 
