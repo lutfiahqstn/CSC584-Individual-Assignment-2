@@ -18,16 +18,18 @@ The application integrates HTML Forms, Java Servlet, JavaBean, JDBC, JSP and Apa
 
 1. Register New Profile – Allows students to submit their personal information.
 
-2. My Profile – Displays the current user's personal information.
+2. Personal Profile Dashboard – Provides a central navigation page where users can access the main features of the application.
 
-3. Edit Personal Profile – Allows users to update their own profile.
+3. My Profile – Displays the current user's personal information.
 
-4. All Student Profiles – Displays all registered student records.
+4. Edit Personal Profile – Allows users to update their own profile.
 
-5. Search Profile – Searches student records by Student ID or name.
+5. All Student Profiles – Displays all registered student records.
 
-6. Update Student Profile – Allows existing student records to be updated.
+6. Search Profile – Searches student records by Student ID or name.
 
-7. Delete Student Profile – Allows selected student records to be deleted with confirmation.
+7. Update Student Profile – Allows existing student records to be updated.
 
-8. Responsive User Interface – Provides an organised and user-friendly interface.
+8. Delete Student Profile – Allows selected student records to be deleted with confirmation.
+
+9. Responsive User Interface – Provides an organised and user-friendly interface.
